@@ -13,6 +13,8 @@ The site is static: Astro writes every page in both languages, and Svelte runs o
 | `src/components`, `src/pages` | Bench, project, meter, exam and the routes of both languages |
 | `tests` | Unit, crawl, bench, feature and accessibility tests |
 
+![The consumer unit](https://raw.githubusercontent.com/dawidolko/Obwodnik/main/docs/readme/project-board.png)
+
 ## The simulation
 
 A circuit becomes a net of nodes, and nodal analysis gives the voltages and currents. Devices then react to current, leakage and coil voltage, and the calculation repeats until nothing changes. A separate check looks for faults that work, such as a switch in the neutral or a missing earth.

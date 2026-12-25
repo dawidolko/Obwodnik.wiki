@@ -1,5 +1,7 @@
 # Obwodnik
 
+![Obwodnik: a picture of the project above a band with its logo, its name and obwodnik.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Obwodnik/images/banner.jpg)
+
 A learning site about home electrical installations. You put breakers, sockets and lamps on a board, pull wires between their terminals, and a simulation works out every voltage and current. When something is wrong, the site says what and why.
 
 **Live site:** https://obwodnik.dawidolko.pl/ · **In English:** https://obwodnik.dawidolko.pl/en/
@@ -15,6 +17,12 @@ A learning site about home electrical installations. You put breakers, sockets a
 - **Atlas:** each part as a 3D model, with both symbols, named terminals and photographs
 - Thirteen chapters, six guides, six calculators and a glossary, with sources
 - Polish and English, light and dark theme, mouse, touch or keyboard, works offline
+
+![The bench with devices](https://raw.githubusercontent.com/dawidolko/Obwodnik/main/docs/readme/bench-light.png)
+
+![A measurement](https://raw.githubusercontent.com/dawidolko/Obwodnik/main/docs/readme/meter.png)
+
+![The contactor, light theme](https://raw.githubusercontent.com/dawidolko/Obwodnik/main/docs/readme/part-light.png)
 
 ## Safety
 
